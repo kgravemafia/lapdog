@@ -1,14 +1,12 @@
 import random
 
-def lapdog():
-    diceValue = random.randint(1, 6)
-    return diceValue
+random_number = random.randint(10, 100)
 
-def startGame():
-    print("Welcome to the game!")
-    print("this program is now live on git")
-    ourdog = lapdog()
-    theirdog = lapdog()
-    print("You rolled a" , ourdog)
-    print("You rolled a", theirdog)
-startGame()
+if random_number > 0:
+  print(f"yor card is: {random_number}")
+  print("damage")
+  print(f"the smaller card is: {random_number - 1}")
+  print("damage")
+else:
+  print(f"The random number is: {random_number}")
+  print("Cannot easily provide a smaller integer.")
